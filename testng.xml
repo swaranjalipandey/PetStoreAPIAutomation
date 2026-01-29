@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="PetSuite" verbose="2" preserve-order="true">
+
+    <listeners>
+        <listener
+                class-name="api.utilities.ExtentReportManager">
+
+        </listener>
+    </listeners>
+    <test name="PetTests">
+
+        <classes>
+
+            <!-- Data Driven Tests -->
+            <!--<class name="api.test.DDTests">
+                <methods>
+                    <include name="testPostUser"/>
+                    <include name="testDeleteUserByName"/>
+                </methods>
+            </class>
+
+            <!- Regular User Tests -->
+            <class name="api.test.UserTests">
+                <methods>
+                    <include name="testPostUser"/>
+                    <include name="testGetUserByName"/>
+                    <include name="testUpdateUser"/>
+                    <include name="testDeleteUserByName"/>
+                </methods>
+            </class>
+
+            <class name="api.test.UserTests2">
+                <methods>
+                    <include name="testPostUser"/>
+                    <include name="testGetUserByName"/>
+                    <include name="testUpdateUser"/>
+                    <include name="testDeleteUserByName"/>
+                </methods>
+            </class>
+
+        </classes>
+
+    </test>
+
+</suite>
